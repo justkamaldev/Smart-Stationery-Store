@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <!-- Character Encoding -->
+    <meta charset="UTF-8">
+
+    <!-- Website Title -->
+    <title>Dream Apartments</title>
+
+    <style>
+
+        /* ================= BODY ================= */
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+        }
+
+        /* ================= HEADER ================= */
+
+        header {
+            background-color: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        /* ================= NAVIGATION ================= */
+
+        nav {
+            background-color: #34495e;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+            font-size: 18px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #f1c40f;
+        }
+
+        /* ================= HERO SECTION ================= */
+
+        .hero {
+            background: url('https://images.unsplash.com/photo-1560185127-6ed189bf02f4') no-repeat center;
+            background-size: cover;
+            height: 350px;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+            color: white;
+            font-size: 40px;
+            font-weight: bold;
+            text-shadow: 2px 2px 5px black;
+        }
+
+        /* ================= MAIN CONTAINER ================= */
+
+        .container {
+            padding: 20px;
+        }
+
+        /* ================= APARTMENT SECTION ================= */
+
+        .apartments {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+        }
+
+        /* ================= CARD DESIGN ================= */
+
+        .card {
+            background-color: white;
+            width: 300px;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0px 0px 10px gray;
+            text-align: center;
+        }
+
+        /* ================= CARD IMAGE ================= */
+
+        .card img {
+            width: 100%;
+            height: 200px;
+        }
+
+        .card h3 {
+            margin: 10px 0;
+        }
+
+        .card p {
+            padding: 0 10px 10px;
+        }
+
+        /* ================= PRICE ================= */
+
+        .price {
+            color: green;
+            font-size: 22px;
+            font-weight: bold;
+            margin-bottom: 15px;
+        }
+
+        /* ================= AMENITIES ================= */
+
+        .amenities {
+            margin-top: 30px;
+        }
+
+        .amenities ul {
+            list-style-type: square;
+            line-height: 2;
+        }
+
+        /* ================= CONTACT ================= */
+
+        .contact {
+            margin-top: 30px;
+        }
+
+        /* ================= FOOTER ================= */
+
+        footer {
+            background-color: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 20px;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <!-- ================= HEADER ================= -->
+
+    <header>
+        <h1>Dream Apartments</h1>
+        <p>Luxury Living in the Heart of the City</p>
+    </header>
+
+    <!-- ================= NAVIGATION BAR ================= -->
+
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">Apartments</a>
+        <a href="#">Amenities</a>
+        <a href="#">Contact</a>
+    </nav>
+
+    <!-- ================= HERO IMAGE ================= -->
+
+    <div class="hero">
+        Find Your Perfect Home
+    </div>
+
+    <!-- ================= MAIN CONTENT ================= -->
+
+    <div class="container">
+
+        <!-- ================= APARTMENT HEADING ================= -->
+
+        <h2>Our Apartments</h2>
+
+        <!-- ================= APARTMENT CARDS ================= -->
+
+        <div class="apartments">
+
+            <!-- 1 BHK -->
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1507089947368-19c1da9775ae" alt="1 BHK">
+
+                <h3>1 BHK</h3>
+
+                <p>Comfortable 1 bedroom apartment.</p>
+
+                <div class="price">₹25 Lakhs</div>
+            </div>
+
+            <!-- 2 BHK -->
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1493809842364-78817add7ffb" alt="2 BHK">
+
+                <h3>2 BHK</h3>
+
+                <p>Spacious apartment for families.</p>
+
+                <div class="price">₹45 Lakhs</div>
+            </div>
+
+            <!-- 3 BHK -->
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1484154218962-a197022b5858" alt="3 BHK">
+
+                <h3>3 BHK</h3>
+
+                <p>Luxury apartment with modern design.</p>
+
+                <div class="price">₹75 Lakhs</div>
+            </div>
+
+        </div>
+
+        <!-- ================= AMENITIES ================= -->
+
+        <div class="amenities">
+
+            <h2>Amenities</h2>
+
+            <ul>
+                <li>Swimming Pool</li>
+                <li>Gym</li>
+                <li>24/7 Security</li>
+                <li>Parking Facility</li>
+            </ul>
+
+        </div>
+
+        <!-- ================= CONTACT ================= -->
+
+        <div class="contact">
+
+            <h2>Contact Us</h2>
+
+            <p>Email: info@dreamapartment.com</p>
+
+            <p>Phone: +91 9876543210</p>
+
+        </div>
+
+    </div>
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer>
+        <p>© 2026 Dream Apartments | All Rights Reserved</p>
+    </footer>
+
+</body>
+
+</html>

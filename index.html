@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stationery Store</title>
+
+    <style>
+    
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+}
+
+header {
+    background: #2c3e50;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+header h1{
+            font-size:35px;
+ }
+
+nav a {
+    color: white;
+    margin: 10px;
+    text-decoration: none;
+    font-size: 18px;
+}
+
+nav{
+    margin-top:15px;
+}
+
+nav a:hover {
+    color: yellow;
+}
+
+.hero {
+    background: #3498db;
+    color: white;
+    padding: 50px;
+    text-align: center;
+}
+
+.hero h2{
+            font-size:40px;
+            margin-bottom:10px;
+        }
+
+.products {
+    padding: 40px;
+    text-align: center;
+}
+
+ .products h2{
+            margin-bottom:30px;
+            font-size:35px;
+            color:#2c3e50;
+        }
+
+.product-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.product-card {
+    border: 1px solid #ccc;
+    padding: 15px;
+    width: 180px;
+    border-radius: 10px;
+    background: #f9f9f9;
+}
+
+.product-card img {
+    width: 100%;
+    height: 170px;
+    border-radius: 10px;
+    object-fit: cover;
+}
+
+.product-card h3{
+            margin-top:10px;
+            color:#2c3e50;
+}
+
+.product-card button {
+    background: #27ae60;
+    color: white;
+    border: none;
+    padding: 8px;
+    margin-top: 10px;
+    cursor: pointer;
+}
+
+.product-card button:hover {
+    background: #913221;
+}
+
+
+#contact {
+    background: #ecf0f1;
+    padding: 40px;
+    text-align: center;
+}
+
+#contact h2{
+            margin-bottom:15px;
+        }
+
+footer {
+    background: #2c3e50;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+@media(max-width:768px){
+
+            .hero h2{
+                font-size:28px;
+            }
+        
+            .product-card{
+                width:90%;
+            }
+
+        }
+
+</style>
+</head>
+
+<body>
+    
+    <header>
+        <h1>🛒 Smart Stationery Store</h1>
+        <p>Your Daily Study Essentials</p><br>
+        <nav>
+            <a href="#">Home</a>
+            <a href="#pro">Products</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    
+    <section class="hero">
+        <h2>Welcome to Smart Stationery</h2>
+        <p>Best Quality Stationery Products at Affordable Prices</p>
+    </section>
+
+    
+    <div id="pro">
+    <section class="products">
+        <h2>Our Products</h2>
+
+    <div class="product-container">
+
+        <div class="product-card">
+            <img src="https://www.penhouse.in/media/catalog/product/1/2/12275_other_2.webp?width=870&height=1110&store=default&image-type=image" alt="Pen" width="200">
+            <h3>Pen</h3>
+            <p>₹10</p>
+            <button>Buy Now</button>
+         </div>
+
+        <div class="product-card">
+            <img src="https://4.imimg.com/data4/UC/XG/ANDROID-23644040/product.jpeg" alt="Notebook" width="200" >
+            <h3>Notebook</h3>
+            <p>₹50</p>
+            <button>Buy Now</button>
+        </div>
+
+        <div class="product-card">
+            <img src="https://writegear.co.za/wp-content/uploads/2019/08/Faber-Castell-Graphite-Sketch-Pencils-2.jpg.webp" alt="Pencil" width="200" >
+            <h3>Pencil</h3>
+            <p>₹5</p>
+            <button>Buy Now</button>
+            </div>
+
+    <div class="product-card">
+            <img src="https://www.quickpantry.in/cdn/shop/products/apsara-non-dust-eraser-quick-pantry-2.jpg?v=1710538919" alt="Eraser" width="200" >
+            <h3>Eraser</h3>
+            <p>₹4</p>
+            <button>Buy Now</button>
+      </div>
+            
+    <div class="product-card">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQmt5vErg0hZ_UykknFOBU7JHGfs74ShsgUZw&s" alt="Marker" width="200" >
+          <h3>Marker</h3>
+          <p>₹60</p>
+          <button>Buy Now</button>
+    </div>
+
+    <div class="product-card">
+          <img src="https://cdn.dotpe.in/longtail/store-items/8512205/RcCH5LRn.webp" alt="Marker" width="200">
+          <h3>combo set Pen</h3>
+          <p>₹90</p>
+          <button>Buy Now</button>
+    </div>
+
+    <div class="product-card">
+         <img src="https://bbag.in/cdn/shop/files/pencil-sharpener.jpg?v=1700305857" alt="Sharpener" width="200">
+         <h3>Sharpener</h3>
+         <p>₹10</p>
+         <button>Buy Now</button>
+    </div>
+
+    <div class="product-card">
+         <img src="https://www.rapiddeliveryservices.in/uploads/webp/q_30_cm_scale_37800-.webp" alt="Scale" width="200">
+         <h3>Scale (30cm)</h3>
+         <p>₹15</p>
+         <button>Buy Now</button>
+    </div>
+
+    <div class="product-card">
+          <img src="https://m.media-amazon.com/images/I/71g9ntCnpYL._SY355_.jpg" alt="Pencil Set" width="200">
+          <h3>Pencil Set</h3>
+          <p>₹50</p>
+          <button>Buy Now</button>
+    </div>
+           
+    <div class="product-card">
+        <img src="https://rukminim2.flixcart.com/image/767/767/xif0q/marker-highlighter/6/7/v/-original-imagw3dtyrrjazhg.jpeg?q=90" alt="Highlighter" width="200">
+        <h3>Highlighter</h3>
+        <p>₹35</p>
+        <button>Buy Now</button>
+    </div>
+
+    <div class="product-card">
+        <img src="https://monafstores.com/wp-content/uploads/2020/06/Fevi_Stick.jpg.webp" alt="Glue" width="200">
+        <h3>Glue Stick</h3>
+        <p>₹40</p>
+        <button>Buy Now</button>
+    </div>
+
+    <div class="product-card">
+        <img src="https://tiimg.tistatic.com/fp/2/007/745/a5-size-plain-cover-soft-pages-rectangular-notebook-diary-315.jpg" alt="File" width="200">
+        <h3>Diary Notebook</h3>
+        <p>₹50</p>
+        <button>Buy Now</button>
+    </div>
+
+    <div class="product-card">
+        <img src="https://statmo.in/wp-content/uploads/2023/10/Camel-Drawing-Pencils-Pack-of-10.jpg" alt="Sketch Pen" width="200">
+        <h3>Sketch Pens</h3>
+        <p>₹90</p>
+        <button>Buy Now</button>
+    </div>
+
+    <div class="product-card">
+        <img src="https://static1.industrybuying.com/products/office-supplies/staplers-removers-punches/staplers/OFF.STA.81475560_1667988911241.webp" alt="Stapler" width="200">
+        <h3>Stapler</h3>
+        <p>₹70</p>
+        <button>Buy Now</button>
+    </div>
+     </div>
+        
+    </section>
+    </div>
+
+    
+    <section id="contact">
+        <h2>Contact Us</h2>
+        <p>Email: smartstationery@gmail.com</p>
+        <p>Phone: +91 9876543210</p>
+    </section>
+
+   
+    <footer>
+        <p>© 2026 Smart Stationery | Designed by NoteBazaar</p>
+    </footer>
+
+</body>
+</html>
